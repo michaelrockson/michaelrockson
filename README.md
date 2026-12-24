@@ -1,21 +1,32 @@
-# Michael Rockson Coffie
+# Hi, I'm Michael Rockson
 
-### Software Engineer | Now Open to Full-Time Roles and Contract Projects
+**Software Engineer building web applications, backend systems and business automations.**
 
-I build and improve applications, automate data workflows, and troubleshoot existing systems to keep business processes running reliably.
+I've worked on software across different business environments, from internal applications and REST APIs to customer-facing products and automation workflows.
 
-My experience spans application development, process automation, and enterprise applications.
+Some of my experience includes:
 
-### What I have delivered
+- **Business applications:** Developed a Laravel-based REST API support tool and contributed to Angular applications at Grundfos Ghana.
+- **Production support:** Investigated and resolved 30+ production issues, working with developers and stakeholders across different teams.
+- **Business automation:** Developing AI-powered agents and internal applications for marketing, sales, finance, recovery and engineering operations.
+- **Web development:** Built applications using React, Next.js, TypeScript, Node.js and Python.
 
-- **Customer Support System at Grundfos Ghana:** Built support tools with ticket escalation and automatic alerts using Laravel, so support teams could track every customer issue and send hard cases to the right people.
-- **Data Automation at Shop Online New York:** Improved a Python and Playwright scraper that collects online store product data, calculates pricing and profit and produces organized Excel reports.
-- **Enterprise Application at Grundfos Ghana:** Fixed 30+ issues across payment, analytics and inventory systems in an Angular enterprise application, so important business processes kept running reliably.
+### Technologies I work with
 
-### Tools I work with
+- **Languages:** TypeScript, JavaScript, Python, PHP
+- **Frontend:** React, Next.js, Angular
+- **Backend:** Node.js, Laravel, Python
+- **Databases:** PostgreSQL, MySQL, SQLite
+- **Tools:** Git, Docker, Playwright
 
-Python | TypeScript | JavaScript | Laravel | React | Angular | PostgreSQL | REST APIs | Git
+### Projects
 
-### Get in touch
+I use my repositories to explore ideas, build applications and document practical engineering work.
 
-Message me on [LinkedIn](https://www.linkedin.com/in/michaelrockson/) or email coffiecodes@gmail.com.
+Take a look around.
+
+### Find me elsewhere
+
+- **Portfolio:** [michaelrockson.vercel.app](https://michaelrockson.vercel.app)
+- **LinkedIn:** [linkedin.com/in/michaelrockson](https://linkedin.com/in/michaelrockson)
+- **Email:** [Get in touch](mailto:)
