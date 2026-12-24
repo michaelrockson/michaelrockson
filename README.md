@@ -6,4 +6,4 @@ I work primarily with TypeScript, JavaScript, Python and PHP, building with Reac
 
 Here you'll find projects I'm building, technical experiments and implementations exploring different areas of software engineering.
 
-You can also find more about my work on my [portfolio](https://michaelrockson.vercel.app/) and [LinkedIn](https://linkedin.com/in/michaelrockson).
+You can also find more about my work on my [website](https://michaelrockson.vercel.app/) and [LinkedIn](https://linkedin.com/in/michaelrockson).
