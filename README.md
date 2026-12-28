@@ -1,4 +1,4 @@
-## Hi, I'm Michael Rockson 👋🏻
+## Hi, I'm Michael Rockson 👋🏽
 
 I'm a software engineer from Ghana specializing in web applications, backend systems and workflow automation that reduce manual work and help teams deliver on client commitments.
 
