@@ -8,4 +8,4 @@ I work primarily with Python, TypeScript, Next.js, React, Angular, and Laravel, 
 
 Here you'll find production-minded projects, technical experiments and implementations exploring full-stack architecture and process automation.
 
-You can explore my case studies on my [portfolio](michaelrockson.vercel.app) or connect with me on [LinkedIn](linkedin.com/in/michaelrockson).
+You can explore my case studies on my [portfolio](https://michaelrockson.vercel.app/casestudy) or connect with me on [LinkedIn](https://linkedin.com/in/michaelrockson).
