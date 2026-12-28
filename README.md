@@ -1,9 +1,11 @@
-# Hi, I'm Michael Rockson 👋🏻
+## Hi, I'm Michael Rockson 👋🏻
 
-I'm a software engineer from Ghana with experience building web applications, backend systems and business automation tools. I've worked with engineering teams at [Grundfos Ghana](https://www.grundfos.com/gh), [Renmo Inc.](https://www.renmo.homes/), [Shop Online New York](https://www.shoponlinenewyork.com/) and [Duly Technologies](https://www.dulytechnologies.com/) , contributing to internal applications, REST APIs, production support and Python development.
+I'm a software engineer from Ghana specializing in web applications, backend systems and workflow automation that reduce manual work and help teams deliver on client commitments.
 
-I work primarily with Python, TypeScript, Next.js, React, Angular and Laravel. I specialize in designing dependable systems, solving practical engineering problems and turning complex requirements into software people can use.
+I've worked with engineering teams at Grundfos Ghana, Renmo Inc., Shop Online New York, and Duly Technologies, building internal tools, automation agents, REST APIs and production systems serving 10,000+ concurrent users.
 
-Here you'll find projects I'm building, technical experiments and implementations exploring different areas of software engineering.
+I work primarily with Python, TypeScript, Next.js, React, Angular, and Laravel, backed by PostgreSQL and MySQL. I focus on designing dependable architecture, resolving production bottlenecks, and turning complex business requirements into software teams rely on every day.
 
-You can also find more about my work on my [website](https://michaelrockson.vercel.app/) and [LinkedIn](https://linkedin.com/in/michaelrockson).
+Here you'll find production-minded projects, technical experiments and implementations exploring full-stack architecture and process automation.
+
+You can explore my case studies on my [portfolio](michaelrockson.vercel.app) or connect with me on [LinkedIn](linkedin.com/in/michaelrockson).
